@@ -62,5 +62,7 @@ Software engineer at **Mercado Livre**, building backend systems for **Mercado P
 
 ---
 
+*Don't let success get to your head. Don't let failure get to your heart*
+
 *"Luck follows courage."* <br>
 *-- Mario Sergio Cortella*
